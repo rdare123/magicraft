@@ -497,6 +497,12 @@
 		},
 		"magicraft_animal_trap": {
 			"textures": "textures/items/net"
+		},
+		"magicraft_mythril_drill": {
+			"textures": "textures/items/mythril_drill"
+		},
+		"magicraft_eldritch_tome": {
+			"textures": "textures/items/book_eldritch"
 		}
 	}
 }

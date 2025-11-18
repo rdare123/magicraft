@@ -3,5 +3,9 @@
 		1,
 		1,
 		0
-	]
+	],
+	"magicraft:ritual_altar": {
+		"sound": "stone",
+		"textures": "magicraft_ritual_altar"
+	}
 }
