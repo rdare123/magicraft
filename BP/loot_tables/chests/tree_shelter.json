@@ -1,0 +1,141 @@
+{
+	"pools": [
+		{
+			"rolls": {
+				"min": 3,
+				"max": 6
+			},
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:iron_sword",
+					"functions": [
+						{
+							"function": "enchant_with_levels",
+							"levels": 5,
+							"treasure": false,
+							"condition": [
+								{
+									"condition": "random_chance",
+									"chance": 0.25
+								}
+							]
+						},
+						{
+							"function": "set_name",
+							"name": "Druid's Edge"
+						}
+					],
+					"weight": 10
+				},
+				{
+					"type": "item",
+					"name": "minecraft:iron_axe",
+					"functions": [
+						{
+							"function": "enchant_with_levels",
+							"levels": 5,
+							"treasure": false,
+							"condition": [
+								{
+									"condition": "random_chance",
+									"chance": 0.25
+								}
+							]
+						},
+						{
+							"function": "set_name",
+							"name": "One With Nature"
+						}
+					],
+					"weight": 10
+				},
+				{
+					"type": "item",
+					"name": "minecraft:iron_pickaxe",
+					"weight": 15
+				},
+				{
+					"type": "item",
+					"name": "minecraft:shield",
+					"weight": 15
+				},
+				{
+					"type": "item",
+					"name": "minecraft:leather_chestplate",
+					"functions": [
+						{
+							"function": "set_name",
+							"name": "Druidic Tunic"
+						}
+					],
+					"weight": 10
+				},
+				{
+					"type": "item",
+					"name": "minecraft:iron_boots",
+					"functions": [
+						{
+							"function": "enchant_with_levels",
+							"levels": 3,
+							"treasure": false
+						}
+					],
+					"weight": 10
+				},
+				{
+					"type": "item",
+					"name": "minecraft:cooked_beef",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 4,
+								"max": 6
+							}
+						}
+					],
+					"weight": 20
+				},
+				{
+					"type": "item",
+					"name": "minecraft:glow_berries",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 8,
+								"max": 16
+							}
+						}
+					],
+					"weight": 20
+				},
+				{
+					"type": "item",
+					"name": "minecraft:moss_block",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 16,
+								"max": 32
+							}
+						}
+					],
+					"weight": 20
+				},
+				{
+					"type": "item",
+					"name": "minecraft:ender_pearl",
+					"weight": 8
+				},
+				{
+					"type": "item",
+					"name": "minecraft:water_bucket",
+					"weight": 15
+				}
+			]
+		}
+	]
+}

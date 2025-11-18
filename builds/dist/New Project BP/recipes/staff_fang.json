@@ -1,0 +1,22 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:staff_fang"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:unbound_staff"
+			},
+			{
+				"item": "magicraft:scroll_fang"
+			}
+		],
+		"result": {
+			"item": "magicraft:staff_fang"
+		}
+	}
+}

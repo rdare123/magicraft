@@ -1,0 +1,18 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:travelers_amulet",
+			"menu_category": {
+				"category": "nature"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_travelers_amulet",
+			"minecraft:durability": {
+				"max_durability": 125
+			},
+			"minecraft:max_stack_size": 1
+		}
+	}
+}

@@ -1,0 +1,197 @@
+{
+	"format_version": "1.21.60",
+	"minecraft:crafting_items_catalog": {
+		"categories": [
+			{
+				"category_name": "equipment",
+				"groups": [
+					{
+						"group_identifier": {
+							"icon": "magicraft:wood_scythe",
+							"name": "magicraft:itemGroup.name.scythe"
+						},
+						"items": [
+							"magicraft:wood_scythe",
+							"magicraft:stone_scythe",
+							"magicraft:copper_scythe",
+							"magicraft:iron_scythe",
+							"magicraft:golden_scythe",
+							"magicraft:mythril_scythe",
+							"magicraft:diamond_scythe",
+							"magicraft:netherite_scythe"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:wood_dagger",
+							"name": "magicraft:itemGroup.name.dagger"
+						},
+						"items": [
+							"magicraft:wood_dagger",
+							"magicraft:stone_dagger",
+							"magicraft:copper_dagger",
+							"magicraft:iron_dagger",
+							"magicraft:gold_dagger",
+							"magicraft:mythril_dagger",
+							"magicraft:diamond_dagger",
+							"magicraft:netherite_dagger"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:wood_saber",
+							"name": "magicraft:itemGroup.name.saber"
+						},
+						"items": [
+							"magicraft:wood_saber",
+							"magicraft:stone_saber",
+							"magicraft:copper_saber",
+							"magicraft:iron_saber",
+							"magicraft:gold_saber",
+							"magicraft:mythril_saber",
+							"magicraft:diamond_saber",
+							"magicraft:netherite_saber"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:wood_greatsword",
+							"name": "magicraft:itemGroup.name.greatsword"
+						},
+						"items": [
+							"magicraft:wood_greatsword",
+							"magicraft:stone_greatsword",
+							"magicraft:copper_greatsword",
+							"magicraft:iron_greatsword",
+							"magicraft:gold_greatsword",
+							"magicraft:mythril_greatsword",
+							"magicraft:diamond_greatsword",
+							"magicraft:netherite_greatsword"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:staff_fang",
+							"name": "magicraft:itemGroup.name.staff"
+						},
+						"items": [
+							"magicraft:staff_fang",
+							"magicraft:staff_healing",
+							"magicraft:staff_invis",
+							"magicraft:staff_nv",
+							"magicraft:staff_resistance",
+							"magicraft:staff_thunder"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:scroll_fang",
+							"name": "magicraft:itemGroup.name.scroll"
+						},
+						"items": [
+							"magicraft:scroll_fang",
+							"magicraft:scroll_healing",
+							"magicraft:scroll_invis",
+							"magicraft:scroll_nv",
+							"magicraft:scroll_resistance",
+							"magicraft:scroll_thunder"
+						]
+					}
+				]
+			},
+			{
+				"category_name": "items",
+				"groups": [
+					{
+						"group_identifier": {
+							"icon": "magicraft:amulet_strength",
+							"name": "magicraft:itemGroup.name.amulet"
+						},
+						"items": [
+							"magicraft:amulet_strength",
+							"magicraft:amulet_haste",
+							"magicraft:amulet_slowfall",
+							"magicraft:amulet_speed",
+							"magicraft:travelers_amulet"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:tome_healing",
+							"name": "magicraft:itemGroup.name.tome"
+						},
+						"items": [
+							"magicraft:tome_absorption",
+							"magicraft:tome_clairvoyance",
+							"magicraft:tome_decay",
+							"magicraft:tome_explosion",
+							"magicraft:tome_familiar",
+							"magicraft:tome_fang",
+							"magicraft:tome_fireprot",
+							"magicraft:tome_healing",
+							"magicraft:tome_jump",
+							"magicraft:tome_nv",
+							"magicraft:tome_protection",
+							"magicraft:tome_reanimate",
+							"magicraft:tome_resistance",
+							"magicraft:tome_thunder",
+							"magicraft:tome_waffinity",
+							"magicraft:tome_weakness",
+							"magicraft:tome_wither",
+							"magicraft:tome_wmending"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:darkbloom__dust",
+							"name": "magicraft:itemGroup.name.darkbloom"
+						},
+						"items": [
+							"magicraft:darkbloom__dust",
+							"magicraft:darkbloom_catalyst",
+							"magicraft:darkbloom_concealer",
+							"magicraft:darkbloom_crystal",
+							"magicraft:darkbloom_lotus",
+							"magicraft:darkbloom_petal"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:starlit_shard",
+							"name": "magicraft:itemGroup.name.star"
+						},
+						"items": [
+							"magicraft:star_fragment",
+							"magicraft:starlit_shard"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:life_essence",
+							"name": "magicraft:itemGroup.name.arcana"
+						},
+						"items": [
+							"magicraft:life_essence",
+							"magicraft:arcane_residue",
+							"magicraft:soul_stone",
+							"magicraft:transmutation_crystal",
+							"magicraft:lunar_stone"
+						]
+					},
+					{
+						"group_identifier": {
+							"icon": "magicraft:rift_rune",
+							"name": "magicraft:itemGroup.name.rune"
+						},
+						"items": [
+							"magicraft:rift_rune",
+							"magicraft:ward_rune",
+							"magicraft:nature_rune",
+							"magicraft:insight_rune"
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_furnace": {
+		"description": {
+			"identifier": "magicraft:arcane_residue"
+		},
+		"tags": [
+			"blast_furnace",
+			"soul_campfire"
+		],
+		"input": "magicraft:life_essence",
+		"output": "magicraft:arcane_residue"
+	}
+}

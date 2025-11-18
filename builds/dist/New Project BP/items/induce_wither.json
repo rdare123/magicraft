@@ -1,0 +1,29 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:induce_wither",
+			"menu_category": {
+				"category": "none"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_induce_wither",
+			"minecraft:use_modifiers": {
+				"use_duration": 1000,
+				"movement_modifier": 0.5
+			},
+			"minecraft:max_stack_size": 1,
+			"minecraft:glint": true,
+			"minecraft:cooldown": {
+				"category": "magicraft:attack_spells",
+				"duration": 3
+			},
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_spell"
+				]
+			}
+		}
+	}
+}

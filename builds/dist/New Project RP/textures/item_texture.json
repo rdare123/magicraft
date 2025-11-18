@@ -1,0 +1,502 @@
+{
+	"resource_pack_name": "MagiCraft Resources",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"magicraft_mythril_sword": {
+			"textures": [
+				"textures/items/mythril_sword"
+			]
+		},
+		"magicraft_mythril_shovel": {
+			"textures": [
+				"textures/items/mythril_shovel"
+			]
+		},
+		"magicraft_mythril_saber": {
+			"textures": "textures/items/mythril_saber"
+		},
+		"magicraft_mythril_dagger": {
+			"textures": "textures/items/mythril_dagger"
+		},
+		"magicraft_mythril_axe": {
+			"textures": "textures/items/mythril_axe"
+		},
+		"magicraft_mythril_pickaxe": {
+			"textures": "textures/items/mythril_pickaxe"
+		},
+		"magicraft_mythril_battleaxe": {
+			"textures": "textures/items/mythril_battleaxe"
+		},
+		"magicraft_mythril_hoe": {
+			"textures": "textures/items/mythril_hoe"
+		},
+		"magicraft_mythril_greatsword": {
+			"textures": "textures/items/mythril_greatsword"
+		},
+		"magicraft_mythril_ingot": {
+			"textures": "textures/items/mythril_ingot"
+		},
+		"magicraft_mythril_boots": {
+			"textures": "textures/items/mythril_boots"
+		},
+		"magicraft_mythril_leggings": {
+			"textures": "textures/items/mythril_leggings"
+		},
+		"magicraft_mythril_chestplate": {
+			"textures": "textures/items/mythril_chestplate"
+		},
+		"magicraft_mythril_helmet": {
+			"textures": "textures/items/mythril_helmet"
+		},
+		"magicraft_copper_sword": {
+			"textures": "textures/items/copper_sword"
+		},
+		"magicraft_copper_saber": {
+			"textures": "textures/items/copper_saber"
+		},
+		"magicraft_copper_shovel": {
+			"textures": "textures/items/copper_shovel"
+		},
+		"magicraft_copper_dagger": {
+			"textures": "textures/items/copper_dagger"
+		},
+		"magicraft_copper_axe": {
+			"textures": "textures/items/copper_axe"
+		},
+		"magicraft_copper_battleaxe": {
+			"textures": "textures/items/copper_battleaxe"
+		},
+		"magicraft_copper_pickaxe": {
+			"textures": "textures/items/copper_pickaxe"
+		},
+		"magicraft_copper_hoe": {
+			"textures": "textures/items/copper_hoe"
+		},
+		"magicraft_copper_greatsword": {
+			"textures": "textures/items/copper_greatsword"
+		},
+		"magicraft_wood_battleaxe": {
+			"textures": "textures/items/wood_battleaxe"
+		},
+		"magicraft_wood_dagger": {
+			"textures": "textures/items/wood_dagger"
+		},
+		"magicraft_wood_saber": {
+			"textures": "textures/items/wood_saber"
+		},
+		"magicraft_wood_greatsword": {
+			"textures": "textures/items/wood_greatsword"
+		},
+		"magicraft_life_essence": {
+			"textures": "textures/items/life_essence"
+		},
+		"magicraft_mythril_nugget": {
+			"textures": "textures/items/mythril_nugget"
+		},
+		"magicraft_mythril_throwing_knife": {
+			"textures": "textures/items/mythril_dagger"
+		},
+		"magicraft_stone_saber": {
+			"textures": "textures/items/stone_saber"
+		},
+		"magicraft_copper_helmet": {
+			"textures": "textures/items/copper_helmet"
+		},
+		"magicraft_copper_chestplate": {
+			"textures": "textures/items/copper_chestplate"
+		},
+		"magicraft_copper_leggings": {
+			"textures": "textures/items/copper_leggings"
+		},
+		"magicraft_copper_boots": {
+			"textures": "textures/items/copper_boots"
+		},
+		"magicraft_stone_greatsword": {
+			"textures": "textures/items/stone_greatsword"
+		},
+		"magicraft_stone_battleaxe": {
+			"textures": "textures/items/stone_battleaxe"
+		},
+		"magicraft_stone_dagger": {
+			"textures": "textures/items/stone_dagger"
+		},
+		"magicraft_iron_saber": {
+			"textures": "textures/items/iron_saber"
+		},
+		"magicraft_iron_greatsword": {
+			"textures": "textures/items/iron_greatsword"
+		},
+		"magicraft_iron_dagger": {
+			"textures": "textures/items/iron_dagger"
+		},
+		"magicraft_iron_battleaxe": {
+			"textures": "textures/items/iron_battleaxe"
+		},
+		"magicraft_gold_saber": {
+			"textures": "textures/items/golden_saber"
+		},
+		"magicraft_gold_greatsword": {
+			"textures": "textures/items/gold_greatsword"
+		},
+		"magicraft_gold_battleaxe": {
+			"textures": "textures/items/gold_battleaxe"
+		},
+		"magicraft_diamond_saber": {
+			"textures": "textures/items/diamond_saber"
+		},
+		"magicraft_diamond_greatsword": {
+			"textures": "textures/items/diamond_greatsword"
+		},
+		"magicraft_diamond_dagger": {
+			"textures": "textures/items/diamond_dagger"
+		},
+		"magicraft_diamond_battleaxe": {
+			"textures": "textures/items/diamond_battleaxe"
+		},
+		"magicraft_heal_spell": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_resistance_spell": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_fireball_spell": {
+			"textures": "textures/items/fireball_spell"
+		},
+		"magicraft_fang_summoning": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_fire_protection": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_induce_wither": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_night_vision_spell": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_fireball_staff": {
+			"textures": "textures/items/unmended_staff"
+		},
+		"magicraft_fireball": {
+			"textures": "textures/items/fireball"
+		},
+		"magicraft_": {
+			"textures": "textures/items/"
+		},
+		"magicraft_unbound_staff": {
+			"textures": "textures/items/unmended_staff"
+		},
+		"magicraft_unbound_tome": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_knife_spell": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_thunder_spell": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_time_spell": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_reanimation_spell": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_summon_familiar": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_healing": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_tome_fang": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_tome_familiar": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_tome_resistance": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_tome_fireprot": {
+			"textures": "textures/items/tome_fireprot"
+		},
+		"magicraft_tome_nv": {
+			"textures": "textures/items/tome_nv"
+		},
+		"magicraft_tome_wither": {
+			"textures": "textures/items/tome_wither"
+		},
+		"magicraft_tome_reanimate": {
+			"textures": "textures/items/tome_reanimate"
+		},
+		"magicraft_tome_thunder": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_spelltable": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_darkbloom__dust": {
+			"textures": "textures/items/darkbloom_dust"
+		},
+		"magicraft_darkbloom_crystal": {
+			"textures": "textures/items/darkbloom_crystal"
+		},
+		"magicraft_scroll_healing": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_scroll_resistance": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_scroll_nv": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_netherite_saber": {
+			"textures": "textures/items/netherite_saber"
+		},
+		"magicraft_gold_dagger": {
+			"textures": "textures/items/gold_dagger"
+		},
+		"magicraft_netherite_battleaxe": {
+			"textures": "textures/items/netherite_battleaxe"
+		},
+		"magicraft_netherite_dagger": {
+			"textures": "textures/items/netherite_dagger"
+		},
+		"magicraft_netherite_greatsword": {
+			"textures": "textures/items/netherite_greatsword"
+		},
+		"magicraft_mythril_bow": {
+			"textures": "textures/items/mythril_bow_standby"
+		},
+		"magicraft_darkbloom_catalyst": {
+			"textures": "textures/items/darkbloom_catalyst"
+		},
+		"magicraft_staff_healing": {
+			"textures": "textures/items/bound_staff"
+		},
+		"magicraft_scroll_fang": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_tome_jump": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_spell_jump": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_weakness": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_induce_weakness": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_scroll_fire": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_staff_thunder": {
+			"textures": "textures/items/bound_staff"
+		},
+		"magicraft_scroll_blind": {
+			"textures": "textures/items/scroll"
+		},
+		"magicraft_staff_invis": {
+			"textures": "textures/items/bound_staff"
+		},
+		"magicraft_darkbloom_petal": {
+			"textures": "textures/items/darkbloom_petal"
+		},
+		"magicraft_darkbloom_lotus": {
+			"textures": "textures/items/darkbloom_lotus"
+		},
+		"magicraft_amulet_haste": {
+			"textures": "textures/items/amulet_haste"
+		},
+		"magicraft_amulet_speed": {
+			"textures": "textures/items/amulet_haste"
+		},
+		"magicraft_amulet_absorption": {
+			"textures": "textures/items/amulet_haste"
+		},
+		"magicraft_amulet_strength": {
+			"textures": "textures/items/amulet_haste"
+		},
+		"magicraft_spell_waffinity": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_waffinity": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_darkbloom_potion": {
+			"textures": "textures/items/potion_bottle_harm"
+		},
+		"magicraft_tome_combined": {
+			"textures": "textures/items/book_combined"
+		},
+		"magicraft_spell_protection": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_protection": {
+			"textures": "textures/items/book_combined"
+		},
+		"magicraft_tome_absorption": {
+			"textures": "textures/items/book_enchanted"
+		},
+		"magicraft_spell_absorption": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_wmending": {
+			"textures": "textures/items/book_combined"
+		},
+		"magicraft_spell_wmending": {
+			"textures": "textures/items/heal_spell"
+		},
+		"magicraft_tome_decay": {
+			"textures": "textures/items/book_combined"
+		},
+		"magicraft_spell_decay": {
+			"textures": "textures/items/attack_spell"
+		},
+		"magicraft_totem_home": {
+			"textures": "textures/items/totem"
+		},
+		"magicraft_totem": {
+			"textures": "textures/items/totem"
+		},
+		"magicraft_changelog": {
+			"textures": "textures/items/book_portfolio"
+		},
+		"magicraft_whetstone": {
+			"textures": "textures/items/whetstone"
+		},
+		"magicraft_totem_vampiric": {
+			"textures": "textures/items/totem"
+		},
+		"magicraft_weighted_ball": {
+			"textures": "textures/items/clay_ball"
+		},
+		"magicraft_red_jelly": {
+			"textures": "textures/items/red_slimeball"
+		},
+		"magicraft_totem_death": {
+			"textures": "textures/items/totem_death"
+		},
+		"magicraft_totem_counterspell": {
+			"textures": "textures/items/totem"
+		},
+		"magicraft_moonlight_sword": {
+			"textures": "textures/items/moonlight_greatsword"
+		},
+		"magicraft_moonlight_sword_base": {
+			"textures": "textures/items/iron_greatsword"
+		},
+		"magicraft_spell_impalement": {
+			"textures": "textures/items/spell_impalement"
+		},
+		"magicraft_soul_stone": {
+			"textures": "textures/items/soul_stone"
+		},
+		"magicraft_lunar_stone": {
+			"textures": "textures/items/lunar_stone"
+		},
+		"magicraft_moonlight_prism": {
+			"textures": "textures/items/moonlight_prism"
+		},
+		"magicraft_star_fragment": {
+			"textures": "textures/items/star_fragment"
+		},
+		"magicraft_moonlight_sword_unpowered": {
+			"textures": "textures/items/iron_greatsword"
+		},
+		"magicraft_iron_ingot": {
+			"textures": "textures/items/iron_ingot"
+		},
+		"magicraft_transmutation_crystal": {
+			"textures": "textures/items/transmutation_crystal"
+		},
+		"magicraft_arcane_residue": {
+			"textures": "textures/items/arcane_residue"
+		},
+		"magicraft_blackstar_gauntlet": {
+			"textures": "textures/items/blackstar_gauntlet"
+		},
+		"magicraft_blackstar_gauntlet_inactive": {
+			"textures": "textures/items/blackstar_gauntlet_inactive"
+		},
+		"magicraft_tome_custom": {
+			"textures": "textures/items/tome_custom"
+		},
+		"magicraft_spell_custom": {
+			"textures": "textures/items/spell_custom"
+		},
+		"magicraft_potion_experience": {
+			"textures": "textures/items/potion_experience"
+		},
+		"magicraft_fermented_potato": {
+			"textures": "textures/items/fermented_potato"
+		},
+		"magicraft_alcoholic_beverage": {
+			"textures": "textures/items/potion_bottle_harm"
+		},
+		"magicraft_acolholic_beverage": {
+			"textures": "textures/items/potion_bottle_harm"
+		},
+		"magicraft_mythril_scythe": {
+			"textures": "textures/items/mythril_scythe"
+		},
+		"magicraft_bag_of_holding": {
+			"textures": "textures/items/bag_of_holding"
+		},
+		"magicraft_copper_scythe": {
+			"textures": "textures/items/copper_scythe"
+		},
+		"magicraft_diamond_scythe": {
+			"textures": "textures/items/diamond_scythe"
+		},
+		"magicraft_iron_scythe": {
+			"textures": "textures/items/iron_scythe"
+		},
+		"magicraft_golden_scythe": {
+			"textures": "textures/items/golden_scythe"
+		},
+		"magicraft_stone_scythe": {
+			"textures": "textures/items/stone_scythe"
+		},
+		"magicraft_wood_scythe": {
+			"textures": "textures/items/wood_scythe"
+		},
+		"magicraft_netherite_scythe": {
+			"textures": "textures/items/netherite_scythe"
+		},
+		"magicraft_travelers_amulet": {
+			"textures": "textures/items/amulet_haste"
+		},
+		"magicraft_starlit_shard": {
+			"textures": "textures/items/starlit_shard"
+		},
+		"magicraft_darkbloom_concealer": {
+			"textures": "textures/items/darkbloom_concealer"
+		},
+		"magicraft_runeblade_unpowered": {
+			"textures": "textures/items/runeblade"
+		},
+		"magicraft_socketing_tool": {
+			"textures": "textures/items/socketing_tool"
+		},
+		"magicraft_ward_rune": {
+			"textures": "textures/items/ward_rune"
+		},
+		"magicraft_insight_rune": {
+			"textures": "textures/items/insight_rune"
+		},
+		"magicraft_nature_rune": {
+			"textures": "textures/items/nature_rune"
+		},
+		"magicraft_rift_rune": {
+			"textures": "textures/items/rift_rune"
+		},
+		"magicraft_quest_journal": {
+			"textures": "textures/items/quest_journal"
+		},
+		"magicraft_animal_trap": {
+			"textures": "textures/items/net"
+		}
+	}
+}

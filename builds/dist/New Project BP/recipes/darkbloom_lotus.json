@@ -1,0 +1,26 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:darkbloom_lotus"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:darkbloom_petal"
+			},
+			"2": {
+				"item": "magicraft:darkbloom_crystal"
+			}
+		},
+		"pattern": [
+			"111",
+			"121"
+		],
+		"result": {
+			"item": "magicraft:darkbloom_lotus"
+		}
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:scroll_thunder",
+			"menu_category": {
+				"category": "equipment"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_scroll_healing",
+			"minecraft:use_modifiers": {
+				"use_duration": 1000,
+				"movement_modifier": 0.5
+			},
+			"minecraft:max_stack_size": 1,
+			"minecraft:glint": true,
+			"minecraft:cooldown": {
+				"category": "magicraft:attack_spells",
+				"duration": 3
+			},
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_scroll"
+				]
+			},
+			"minecraft:durability": {
+				"max_durability": 10,
+				"damage_chance": {
+					"min": 0,
+					"max": 0
+				}
+			}
+		}
+	}
+}

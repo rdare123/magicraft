@@ -1,0 +1,19 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:soul_stone"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:darkbloom_crystal"
+			}
+		],
+		"result": {
+			"item": "magicraft:soul_stone"
+		}
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:feature_rules": {
+		"description": {
+			"identifier": "magicraft:cultist_dungeon_rules",
+			"places_feature": "magicraft:cultist_dungeon"
+		},
+		"conditions": {
+			"placement_pass": "surface_pass",
+			"minecraft:biome_filter": {
+				"test": "has_biome_tag",
+				"operator": "==",
+				"value": "plains"
+			}
+		},
+		"distribution": {
+			"iterations": 1,
+			"scatter_chance": {
+				"numerator": 1,
+				"denominator": 450
+			},
+			"x": 4,
+			"y": "Math.random(20, 50)",
+			"z": 2
+		}
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:moonlight_sword"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:lunar_stone"
+			},
+			"2": {
+				"item": "minecraft:stick"
+			}
+		},
+		"pattern": [
+			"  1",
+			" 1 ",
+			"2  "
+		],
+		"result": {
+			"item": "magicraft:moonlight_sword_unpowered"
+		}
+	}
+}

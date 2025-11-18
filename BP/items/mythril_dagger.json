@@ -1,0 +1,63 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:mythril_dagger",
+			"menu_category": {
+				"category": "equipment",
+				"group": "itemGroup.name.sword"
+			}
+		},
+		"components": {
+			"minecraft:can_destroy_in_creative": false,
+			"minecraft:durability": {
+				"max_durability": 764
+			},
+			"minecraft:damage": 5,
+			"minecraft:digger": {
+				"use_efficiency": true,
+				"destroy_speeds": [
+					{
+						"block": "minecraft:web",
+						"speed": 15
+					},
+					{
+						"block": "minecraft:bamboo",
+						"speed": 60
+					}
+				]
+			},
+			"minecraft:enchantable": {
+				"value": 30,
+				"slot": "sword"
+			},
+			"minecraft:hand_equipped": true,
+			"minecraft:icon": "magicraft_mythril_dagger",
+			"minecraft:max_stack_size": 1,
+			"minecraft:repairable": {
+				"repair_items": [
+					{
+						"items": [
+							"magicraft:mythril_ingot"
+						],
+						"repair_amount": "query.max_durability * 0.25"
+					},
+					{
+						"items": [
+							"magicraft:mythril_dagger"
+						],
+						"repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+					}
+				]
+			},
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_dagger",
+					"minecraft:is_tool",
+					"magicraft:is_mythril",
+					"magicraft:custom_tool"
+				]
+			}
+		}
+	}
+}

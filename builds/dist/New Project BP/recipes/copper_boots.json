@@ -1,0 +1,23 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:copper_boots"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:copper_ingot"
+			}
+		},
+		"pattern": [
+			"1 1",
+			"1 1"
+		],
+		"result": {
+			"item": "magicraft:copper_boots"
+		}
+	}
+}

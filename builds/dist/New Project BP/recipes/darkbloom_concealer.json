@@ -1,0 +1,33 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:darkbloom_concealer"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "string"
+			},
+			"2": {
+				"item": "magicraft:starlit_shard"
+			},
+			"3": {
+				"item": "magicraft:darkbloom__dust"
+			},
+			"4": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"pattern": [
+			"121",
+			"343",
+			"333"
+		],
+		"result": {
+			"item": "magicraft:darkbloom_concealer"
+		}
+	}
+}

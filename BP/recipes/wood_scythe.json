@@ -1,0 +1,27 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:wood_scythe"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:planks"
+			},
+			"2": {
+				"item": "minecraft:stick"
+			}
+		},
+		"pattern": [
+			"111",
+			" 2 ",
+			"2  "
+		],
+		"result": {
+			"item": "magicraft:wood_scythe"
+		}
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:darkbloom_dust"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:life_essence",
+				"count": 1
+			},
+			{
+				"item": "minecraft:glow_ink_sac",
+				"count": 1
+			}
+		],
+		"result": {
+			"item": "magicraft:darkbloom__dust"
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:tome_clairvoyance"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:tome_waffinity"
+			},
+			{
+				"item": "magicraft:tome_nv"
+			},
+			{
+				"item": "magicraft:darkbloom_lotus"
+			}
+		],
+		"result": {
+			"item": "magicraft:tome_clairvoyance"
+		}
+	}
+}

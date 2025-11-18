@@ -1,0 +1,927 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "magicraft:iron_saber",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "enchant_random_gear",
+							"chance": 0.05
+						},
+						{
+							"function": "set_name",
+							"name": "Knight's Saber"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "enchant_random_gear",
+											"chance": 0.05
+										},
+										{
+											"function": "set_name",
+											"name": "Knight's Armor"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "enchant_random_gear",
+															"chance": 0.05
+														},
+														{
+															"function": "set_name",
+															"name": "Knight's Armor"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "enchant_random_gear",
+																			"chance": 0.05
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Knight's Armor"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "enchant_random_gear",
+																							"chance": 0.05
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Knight's Armor"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "item",
+					"name": "magicraft:iron_greatsword",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "enchant_random_gear",
+							"chance": 0.05
+						},
+						{
+							"function": "set_name",
+							"name": "Knight's Greatsword"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "enchant_random_gear",
+											"chance": 0.05
+										},
+										{
+											"function": "set_name",
+											"name": "Knight's Armor"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "enchant_random_gear",
+															"chance": 0.05
+														},
+														{
+															"function": "set_name",
+															"name": "Knight's Armor"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "enchant_random_gear",
+																			"chance": 0.05
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Knight's Armor"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "enchant_random_gear",
+																							"chance": 0.05
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Knight's Armor"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "item",
+					"name": "magicraft:iron_battleaxe",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "enchant_random_gear",
+							"chance": 0.05
+						},
+						{
+							"function": "set_name",
+							"name": "Knight's Battleaxe"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "enchant_random_gear",
+											"chance": 0.05
+										},
+										{
+											"function": "set_name",
+											"name": "Knight's Armor"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "enchant_random_gear",
+															"chance": 0.05
+														},
+														{
+															"function": "set_name",
+															"name": "Knight's Armor"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "enchant_random_gear",
+																			"chance": 0.05
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Knight's Armor"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "enchant_random_gear",
+																							"chance": 0.05
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Knight's Armor"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "item",
+					"name": "magicraft:iron_saber",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "specific_enchants",
+							"enchants": [
+								{
+									"id": "sharpness",
+									"level": [
+										2,
+										2
+									]
+								}
+							]
+						},
+						{
+							"function": "set_name",
+							"name": "Paladin's Saber"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "specific_enchants",
+											"enchants": [
+												{
+													"id": "protection",
+													"level": [
+														1,
+														1
+													]
+												}
+											]
+										},
+										{
+											"function": "set_name",
+											"name": "Paladin's Helmet"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "specific_enchants",
+															"enchants": [
+																{
+																	"id": "protection",
+																	"level": [
+																		1,
+																		1
+																	]
+																}
+															]
+														},
+														{
+															"function": "set_name",
+															"name": "Paladin's Chestplate"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "specific_enchants",
+																			"enchants": [
+																				{
+																					"id": "protection",
+																					"level": [
+																						1,
+																						1
+																					]
+																				}
+																			]
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Paladin's Leggings"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "specific_enchants",
+																							"enchants": [
+																								{
+																									"id": "protection",
+																									"level": [
+																										1,
+																										1
+																									]
+																								}
+																							]
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Paladin's Boots"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "item",
+					"name": "magicraft:iron_greatsword",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "set_name",
+							"name": "Paladin's Greatsword"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						},
+						{
+							"function": "specific_enchants",
+							"enchants": [
+								{
+									"id": "sharpness",
+									"level": [
+										2,
+										2
+									]
+								}
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "specific_enchants",
+											"enchants": [
+												{
+													"id": "protection",
+													"level": [
+														1,
+														1
+													]
+												}
+											]
+										},
+										{
+											"function": "set_name",
+											"name": "Paladin's Helmet"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "specific_enchants",
+															"enchants": [
+																{
+																	"id": "protection",
+																	"level": [
+																		1,
+																		1
+																	]
+																}
+															]
+														},
+														{
+															"function": "set_name",
+															"name": "Paladin's Chestplate"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "specific_enchants",
+																			"enchants": [
+																				{
+																					"id": "protection",
+																					"level": [
+																						1,
+																						1
+																					]
+																				}
+																			]
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Paladin's Leggings"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "specific_enchants",
+																							"enchants": [
+																								{
+																									"id": "protection",
+																									"level": [
+																										1,
+																										1
+																									]
+																								}
+																							]
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Paladin's Boots"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "item",
+					"name": "magicraft:iron_battleaxe",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "set_name",
+							"name": "Paladin's Battleaxe"
+						},
+						{
+							"function": "set_lore",
+							"lore": [
+								"Knights are appointed a weapon of their choice."
+							]
+						},
+						{
+							"function": "specific_enchants",
+							"enchants": [
+								{
+									"id": "sharpness",
+									"level": [
+										2,
+										2
+									]
+								}
+							]
+						}
+					],
+					"pools": [
+						{
+							"rolls": 1,
+							"conditions": [
+								{
+									"condition": "random_chance",
+									"chance": 0.5
+								}
+							],
+							"entries": [
+								{
+									"type": "item",
+									"name": "minecraft:iron_helmet",
+									"weight": 1,
+									"functions": [
+										{
+											"function": "specific_enchants",
+											"enchants": [
+												{
+													"id": "protection",
+													"level": [
+														1,
+														1
+													]
+												}
+											]
+										},
+										{
+											"function": "set_name",
+											"name": "Paladin's Helmet"
+										}
+									],
+									"pools": [
+										{
+											"rolls": 1,
+											"conditions": [
+												{
+													"condition": "random_chance",
+													"chance": 0.5
+												}
+											],
+											"entries": [
+												{
+													"type": "item",
+													"name": "minecraft:iron_chestplate",
+													"weight": 1,
+													"functions": [
+														{
+															"function": "specific_enchants",
+															"enchants": [
+																{
+																	"id": "protection",
+																	"level": [
+																		1,
+																		1
+																	]
+																}
+															]
+														},
+														{
+															"function": "set_name",
+															"name": "Paladin's Chestplate"
+														}
+													],
+													"pools": [
+														{
+															"rolls": 1,
+															"conditions": [
+																{
+																	"condition": "random_chance",
+																	"chance": 0.5
+																}
+															],
+															"entries": [
+																{
+																	"type": "item",
+																	"name": "minecraft:iron_leggings",
+																	"weight": 1,
+																	"functions": [
+																		{
+																			"function": "specific_enchants",
+																			"enchants": [
+																				{
+																					"id": "protection",
+																					"level": [
+																						1,
+																						1
+																					]
+																				}
+																			]
+																		},
+																		{
+																			"function": "set_name",
+																			"name": "Paladin's Leggings"
+																		}
+																	],
+																	"pools": [
+																		{
+																			"rolls": 1,
+																			"conditions": [
+																				{
+																					"condition": "random_chance",
+																					"chance": 0.5
+																				}
+																			],
+																			"entries": [
+																				{
+																					"type": "item",
+																					"name": "minecraft:iron_boots",
+																					"weight": 1,
+																					"functions": [
+																						{
+																							"function": "specific_enchants",
+																							"enchants": [
+																								{
+																									"id": "protection",
+																									"level": [
+																										1,
+																										1
+																									]
+																								}
+																							]
+																						},
+																						{
+																							"function": "set_name",
+																							"name": "Paladin's Boots"
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

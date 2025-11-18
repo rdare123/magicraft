@@ -1,0 +1,29 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "loot_table",
+					"name": "loot_tables/chests/knight_tomb_loot.json",
+					"weight": 100
+				},
+				{
+					"type": "loot_table",
+					"name": "loot_tables/chests/priest_tomb_loot.json",
+					"weight": 100
+				},
+				{
+					"type": "loot_table",
+					"name": "loot_tables/chests/noble_tomb_loot.json",
+					"weight": 100
+				},
+				{
+					"type": "loot_table",
+					"name": "loot_tables/chests/pilfered_tomb_loot.json",
+					"weight": 25
+				}
+			]
+		}
+	]
+}

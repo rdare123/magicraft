@@ -1,0 +1,90 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "magicraft:mythril_dagger",
+			"is_spawnable": false,
+			"is_summonable": false,
+			"is_experimental": false,
+			"runtime_identifier": "minecraft:snowball"
+		},
+		"components": {
+			"minecraft:collision_box": {
+				"width": 1,
+				"height": 1
+			},
+			"minecraft:projectile": {
+				"on_hit": {
+					"impact_damage": {
+						"damage": 6,
+						"knockback": true,
+						"semi_random_diff_damage": false
+					},
+					"stick_in_ground": {
+						"shake_time": 0
+					},
+					"definition_event": {
+						"event_trigger": {
+							"event": "magicraft:drop_item"
+						}
+					}
+				},
+				"liquid_inertia": 0.4,
+				"hit_sound": "item.trident.hit",
+				"hit_ground_sound": "item.trident.hit_ground",
+				"power": 5,
+				"gravity": 0.1,
+				"uncertainty_base": 1,
+				"uncertainty_multiplier": 0,
+				"stop_on_hurt": true,
+				"anchor": 1,
+				"should_bounce": true,
+				"multiple_targets": false,
+				"offset": [
+					0,
+					-0.1,
+					0
+				],
+				"reflect_on_hurt": true
+			},
+			"minecraft:physics": {
+				"has_gravity": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:conditional_bandwidth_optimization": {
+				"default_values": {
+					"max_optimized_distance": 80,
+					"max_dropped_ticks": 10,
+					"use_motion_prediction_hints": true
+				}
+			}
+		},
+		"component_groups": {
+			"magicraft:drop_item": {
+				"minecraft:spawn_entity": {
+					"entities": [
+						{
+							"single_use": true,
+							"spawn_item": "magicraft:mythril_throwing_knife",
+							"max_wait_time": 0,
+							"min_wait_time": 0
+						}
+					]
+				},
+				"minecraft:instant_despawn": {}
+			}
+		},
+		"events": {
+			"magicraft:drop_item": {
+				"add": {
+					"component_groups": [
+						"magicraft:drop_item"
+					]
+				}
+			}
+		}
+	}
+}

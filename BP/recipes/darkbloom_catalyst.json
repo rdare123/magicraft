@@ -1,0 +1,30 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:darkbloom_catalyst"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:cobblestone"
+			},
+			"2": {
+				"item": "minecraft:diamond"
+			},
+			"3": {
+				"item": "magicraft:darkbloom_crystal"
+			}
+		},
+		"pattern": [
+			"121",
+			"232",
+			"121"
+		],
+		"result": {
+			"item": "magicraft:darkbloom_catalyst"
+		}
+	}
+}

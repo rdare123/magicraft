@@ -1,0 +1,14 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_brewing_container": {
+		"description": {
+			"identifier": "magicraft:alcoholic_beverage"
+		},
+		"tags": [
+			"brewing_stand"
+		],
+		"input": "minecraft:potion:0",
+		"reagent": "magicraft:fermented_potato",
+		"output": "magicraft:alcoholic_beverage"
+	}
+}

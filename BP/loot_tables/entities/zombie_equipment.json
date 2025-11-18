@@ -1,0 +1,28 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "loot_table",
+					"name": "loot_tables/peasant_gear.json",
+					"weight": 10
+				},
+				{
+					"type": "loot_table",
+					"name": "loot_tables/knight_gear.json",
+					"weight": 1
+				},
+				{
+					"type": "loot_table",
+					"weight": 5,
+					"name": "loot_tables/trainee_gear.json"
+				},
+				{
+					"type": "empty",
+					"weight": 100
+				}
+			]
+		}
+	]
+}

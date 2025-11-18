@@ -1,0 +1,27 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:moonlight_prism"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:amethyst_shard"
+			},
+			"2": {
+				"item": "minecraft:diamond"
+			}
+		},
+		"pattern": [
+			" 1 ",
+			"1 1",
+			"222"
+		],
+		"result": {
+			"item": "magicraft:moonlight_prism"
+		}
+	}
+}

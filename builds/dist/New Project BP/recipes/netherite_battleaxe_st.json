@@ -1,0 +1,15 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_smithing_transform": {
+		"description": {
+			"identifier": "magicraft:netherite_battleaxe_st"
+		},
+		"tags": [
+			"smithing_table"
+		],
+		"template": "minecraft:netherite_upgrade_smithing_template",
+		"base": "magicraft:diamond_battleaxe",
+		"addition": "minecraft:netherite_ingot",
+		"result": "magicraft:netherite_battleaxe"
+	}
+}

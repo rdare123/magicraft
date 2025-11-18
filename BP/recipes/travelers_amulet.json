@@ -1,0 +1,30 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:travelers_amulet"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:string"
+			},
+			"2": {
+				"item": "minecraft:gold_ingot"
+			},
+			"3": {
+				"item": "magicraft:starlit_shard"
+			}
+		},
+		"pattern": [
+			" 1 ",
+			"232",
+			"222"
+		],
+		"result": {
+			"item": "magicraft:travelers_amulet"
+		}
+	}
+}

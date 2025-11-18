@@ -1,0 +1,31 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:spell_clairvoyance",
+			"menu_category": {
+				"category": "none"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_heal_spell",
+			"minecraft:use_modifiers": {
+				"use_duration": 1000,
+				"movement_modifier": 0.5
+			},
+			"minecraft:max_stack_size": 1,
+			"minecraft:glint": true,
+			"minecraft:cooldown": {
+				"category": "magicraft:support_spells",
+				"duration": 3
+			},
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_spell",
+					"magicraft:has_duration",
+					"magicraft:has_amplifier"
+				]
+			}
+		}
+	}
+}

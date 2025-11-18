@@ -1,0 +1,22 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:darkbloom_crystal"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:darkbloom__dust"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		],
+		"result": {
+			"item": "magicraft:darkbloom_crystal"
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"format_version": "1.20.30",
+	"minecraft:structure_template_feature": {
+		"description": {
+			"identifier": "magicraft:cultist_dungeon"
+		},
+		"structure_name": "mystructure:cultist_dungeon",
+		"adjustment_radius": 16,
+		"constraints": {}
+	}
+}

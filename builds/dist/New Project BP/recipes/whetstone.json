@@ -1,0 +1,30 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:whetstone"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:diamond"
+			},
+			"2": {
+				"item": "minecraft:iron_ingot"
+			},
+			"3": {
+				"item": "minecraft:planks"
+			}
+		},
+		"pattern": [
+			"111",
+			"222",
+			"333"
+		],
+		"result": {
+			"item": "magicraft:whetstone"
+		}
+	}
+}

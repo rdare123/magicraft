@@ -1,0 +1,22 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:totem_counterspell",
+			"menu_category": {
+				"category": "equipment"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_totem_home",
+			"minecraft:glint": true,
+			"minecraft:max_stack_size": 1,
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_totem"
+				]
+			},
+			"minecraft:allow_off_hand": true
+		}
+	}
+}

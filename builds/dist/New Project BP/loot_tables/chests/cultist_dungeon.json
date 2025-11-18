@@ -1,0 +1,216 @@
+{
+	"pools": [
+		{
+			"rolls": {
+				"min": 3,
+				"max": 6
+			},
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:rotten_flesh",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 2,
+								"max": 5
+							}
+						}
+					],
+					"weight": 80
+				},
+				{
+					"type": "item",
+					"name": "minecraft:bone",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 3
+							}
+						}
+					],
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "minecraft:charcoal",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 2
+							}
+						}
+					],
+					"weight": 60
+				},
+				{
+					"type": "item",
+					"name": "minecraft:redstone",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 3
+							}
+						}
+					],
+					"weight": 70
+				},
+				{
+					"type": "item",
+					"name": "minecraft:glass_bottle",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 2
+							}
+						}
+					],
+					"weight": 65
+				},
+				{
+					"type": "item",
+					"name": "minecraft:black_dye",
+					"weight": 60
+				},
+				{
+					"type": "item",
+					"name": "minecraft:candle",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 2
+							}
+						}
+					],
+					"weight": 50
+				},
+				{
+					"type": "item",
+					"name": "minecraft:ghast_tear",
+					"weight": 30
+				},
+				{
+					"type": "item",
+					"name": "minecraft:blaze_powder",
+					"weight": 40
+				},
+				{
+					"type": "item",
+					"name": "minecraft:enchanted_book",
+					"functions": [
+						{
+							"function": "enchant_randomly",
+							"treasure": true
+						}
+					],
+					"weight": 20
+				},
+				{
+					"type": "item",
+					"name": "minecraft:leather_chestplate",
+					"weight": 35
+				},
+				{
+					"type": "item",
+					"name": "minecraft:soul_sand",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 2
+							}
+						}
+					],
+					"weight": 40
+				},
+				{
+					"type": "item",
+					"name": "minecraft:crying_obsidian",
+					"weight": 30
+				},
+				{
+					"type": "item",
+					"name": "minecraft:golden_carrot",
+					"weight": 20
+				},
+				{
+					"type": "item",
+					"name": "minecraft:enchanted_book",
+					"functions": [
+						{
+							"function": "specific_enchants",
+							"enchants": [
+								{
+									"id": "vanishing",
+									"level": [
+										1
+									]
+								}
+							]
+						}
+					],
+					"weight": 15
+				},
+				{
+					"type": "item",
+					"name": "minecraft:nether_wart",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 3
+							}
+						}
+					],
+					"weight": 30
+				},
+				{
+					"type": "item",
+					"name": "minecraft:obsidian",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 2,
+								"max": 3
+							}
+						}
+					],
+					"weight": 30
+				},
+				{
+					"type": "item",
+					"name": "minecraft:book",
+					"weight": 15
+				},
+				{
+					"type": "item",
+					"name": "minecraft:gold_nugget",
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 1,
+								"max": 3
+							}
+						}
+					],
+					"weight": 40
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_smithing_transform": {
+		"description": {
+			"identifier": "magicraft:netherite_saber_st"
+		},
+		"tags": [
+			"smithing_table"
+		],
+		"template": "minecraft:netherite_upgrade_smithing_template",
+		"base": "magicraft:diamond_saber",
+		"addition": "minecraft:netherite_ingot",
+		"result": "magicraft:netherite_saber"
+	}
+}

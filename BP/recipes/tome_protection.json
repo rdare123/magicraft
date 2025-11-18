@@ -1,0 +1,25 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:tome_protection"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:tome_resistance"
+			},
+			{
+				"item": "magicraft:fire_protection"
+			},
+			{
+				"item": "magicraft:darkbloom_lotus"
+			}
+		],
+		"result": {
+			"item": "magicraft:tome_protection"
+		}
+	}
+}

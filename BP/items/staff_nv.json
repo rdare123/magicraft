@@ -1,0 +1,36 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "magicraft:staff_nv",
+			"menu_category": {
+				"category": "equipment"
+			}
+		},
+		"components": {
+			"minecraft:icon": "magicraft_staff_healing",
+			"minecraft:use_modifiers": {
+				"use_duration": 1000,
+				"movement_modifier": 0.5
+			},
+			"minecraft:max_stack_size": 1,
+			"minecraft:glint": true,
+			"minecraft:cooldown": {
+				"category": "magicraft:staves",
+				"duration": 3
+			},
+			"minecraft:tags": {
+				"tags": [
+					"magicraft:is_staff"
+				]
+			},
+			"minecraft:durability": {
+				"max_durability": 150,
+				"damage_chance": {
+					"min": 0,
+					"max": 0
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:mythril_chestplate"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:mythril_ingot"
+			}
+		},
+		"pattern": [
+			"1 1",
+			"111",
+			"111"
+		],
+		"result": {
+			"item": "magicraft:mythril_chestplate"
+		}
+	}
+}

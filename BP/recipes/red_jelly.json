@@ -1,0 +1,27 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:red_jelly"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:rotten_flesh"
+			},
+			"2": {
+				"item": "minecraft:slime_ball"
+			}
+		},
+		"pattern": [
+			" 1 ",
+			"121",
+			" 1 "
+		],
+		"result": {
+			"item": "magicraft:red_jelly"
+		}
+	}
+}

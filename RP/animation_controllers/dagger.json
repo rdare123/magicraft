@@ -1,0 +1,58 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.dagger.move": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"falling": "query.is_moving == 1 && query.variant == 0"
+						}
+					],
+					"particle_effects": [
+						{
+							"effect": "endrod",
+							"locator": "particle"
+						}
+					]
+				},
+				"falling": {
+					"particle_effects": [
+						{
+							"effect": "endrod",
+							"locator": "particle"
+						}
+					],
+					"transitions": [
+						{
+							"default": "(1.0)"
+						}
+					]
+				}
+			}
+		},
+		"controller.animation.dagger.return": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"returning": "query.is_moving == 0"
+						}
+					]
+				},
+				"returning": {
+					"transitions": [
+						{
+							"default": "(0.0)"
+						}
+					],
+					"animations": [
+						{
+							"returning": "(1.0)"
+						}
+					]
+				}
+			}
+		}
+	}
+}

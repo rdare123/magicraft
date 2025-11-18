@@ -1,0 +1,14 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_brewing_container": {
+		"description": {
+			"identifier": "magicraft:experience_bottle"
+		},
+		"tags": [
+			"brewing_stand"
+		],
+		"input": "minecraft:potion:4",
+		"reagent": "magicraft:life_essence",
+		"output": "magicraft:potion_experience"
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:staff_thunder"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:unbound_staff"
+			},
+			{
+				"item": "magicraft:scroll_thunder"
+			}
+		],
+		"result": {
+			"item": "magicraft:staff_thunder"
+		}
+	}
+}

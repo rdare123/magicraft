@@ -1,0 +1,23 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:mythril_boots"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:mythril_ingot"
+			}
+		},
+		"pattern": [
+			"1 1",
+			"1 1"
+		],
+		"result": {
+			"item": "magicraft:mythril_boots"
+		}
+	}
+}

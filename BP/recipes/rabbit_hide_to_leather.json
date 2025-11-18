@@ -1,0 +1,23 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:rabbit_hide_to_leather"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"pattern": [
+			"11",
+			"11"
+		],
+		"result": {
+			"item": "minecraft:leather"
+		}
+	}
+}

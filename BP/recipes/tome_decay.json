@@ -1,0 +1,25 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:tome_decay"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:tome_wither"
+			},
+			{
+				"item": "magicraft:tome_weakness"
+			},
+			{
+				"item": "magicraft:darkbloom_lotus"
+			}
+		],
+		"result": {
+			"item": "magicraft:tome_decay"
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:tome_wither"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:unbound_tome"
+			},
+			{
+				"item": "magicraft:darkbloom_crystal"
+			},
+			{
+				"item": "magicraft:darkbloom__dust"
+			}
+		],
+		"result": {
+			"item": "magicraft:tome_wither"
+		}
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"format_version": "1.20.30",
+	"minecraft:structure_template_feature": {
+		"description": {
+			"identifier": "magicraft:acacia_mine"
+		},
+		"structure_name": "mystructure:acacia_mine",
+		"adjustment_radius": 16,
+		"constraints": {
+			"grounded": {},
+			"unburied": {}
+		}
+	}
+}

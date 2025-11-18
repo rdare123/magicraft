@@ -1,0 +1,24 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:totem_counterspell"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:totem"
+			},
+			{
+				"item": "magicraft:arcane_residue"
+			}
+		],
+		"result": [
+			{
+				"item": "magicraft:totem_counterspell"
+			}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"format_version": "1.20.30",
+	"minecraft:structure_template_feature": {
+		"description": {
+			"identifier": "magicraft:star_altar"
+		},
+		"structure_name": "mystructure:star_altar",
+		"adjustment_radius": 16,
+		"constraints": {
+			"grounded": {},
+			"unburied": {},
+			"block_intersection": {
+				"block_allowlist": [
+					"minecraft:air",
+					"minecraft:grass_block"
+				]
+			}
+		}
+	}
+}

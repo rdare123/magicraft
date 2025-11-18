@@ -1,0 +1,30 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:rune_nature"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:life_essence"
+			},
+			"2": {
+				"item": "minecraft:grass_block"
+			},
+			"3": {
+				"item": "minecraft:clay_ball"
+			}
+		},
+		"pattern": [
+			" 1 ",
+			"222",
+			"333"
+		],
+		"result": {
+			"item": "magicraft:nature_rune"
+		}
+	}
+}

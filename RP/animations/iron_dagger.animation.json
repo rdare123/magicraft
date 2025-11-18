@@ -1,0 +1,25 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.iron_dagger.falling": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"bone": {
+					"rotation": {
+						"0.0": [
+							"-query.target_x_rotation",
+							"-query.body_y_rotation",
+							0
+						],
+						"0.02": [
+							"-query.target_x_rotation",
+							"-query.body_y_rotation",
+							0
+						]
+					}
+				}
+			}
+		}
+	}
+}

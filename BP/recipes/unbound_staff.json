@@ -1,0 +1,24 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:unbound_staff"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "minecraft:stick"
+			}
+		},
+		"pattern": [
+			"11",
+			" 1",
+			" 1"
+		],
+		"result": {
+			"item": "magicraft:unbound_staff"
+		}
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "magicraft:vampiric_totem"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "magicraft:totem"
+			},
+			{
+				"item": "magicraft:darkbloom__dust"
+			}
+		],
+		"result": {
+			"item": "magicraft:totem_vampiric"
+		}
+	}
+}

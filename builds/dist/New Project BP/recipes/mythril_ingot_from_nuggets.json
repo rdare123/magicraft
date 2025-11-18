@@ -1,0 +1,24 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "magicraft:mythril_ingot_from_nuggets"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"key": {
+			"1": {
+				"item": "magicraft:mythril_nugget"
+			}
+		},
+		"pattern": [
+			"111",
+			"111",
+			"111"
+		],
+		"result": {
+			"item": "magicraft:mythril_ingot"
+		}
+	}
+}

@@ -1,0 +1,99 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "magicraft:tome_healing",
+					"weight": 100
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_fang",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_familiar",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_resistance",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_fireprot",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_nv",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_wither",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_reanimate",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_thunder",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_jump",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_weakness",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_waffinity",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_clairvoyance",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_protection",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_absorption",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_decay",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_wmending",
+					"weight": 75
+				},
+				{
+					"type": "item",
+					"name": "magicraft:tome_explosion",
+					"weight": 75
+				}
+			]
+		}
+	]
+}
