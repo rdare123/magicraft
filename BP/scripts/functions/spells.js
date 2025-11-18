@@ -1,3 +1,5 @@
+import { world, system } from "@minecraft/server"
+
 export function spells() {
     for (const player of world.getPlayers()) {
         const item = player.getComponent("equippable").getEquipment("Mainhand")

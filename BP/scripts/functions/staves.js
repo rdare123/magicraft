@@ -1,3 +1,5 @@
+import { world } from "@minecraft/server"
+
 export function staves() {
     for (const player of world.getPlayers()) {
         const item = player?.getComponent("equippable").getEquipment("Mainhand")
